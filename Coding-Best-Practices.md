@@ -11,5 +11,6 @@ As our codebase grows, it's important that it is well-documented and easy to use
    * @param b The second point of the line segment in the robot frame
    * @parma r The radius of the circle
    */
-geometry_msgs::msg::Point circleSegmentIntersection(const geometry_msgs::msg::Point & a, const geometry_msgs::msg::Point & b, double r);
+geometry_msgs::msg::Point circleSegmentIntersection(const geometry_msgs::msg::Point & a, 
+    const geometry_msgs::msg::Point & b, double r);
 ```

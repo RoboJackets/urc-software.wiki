@@ -16,7 +16,7 @@ Your functions should be commented. We generally put function comments in header
 geometry_msgs::msg::Point circleSegmentIntersection(const geometry_msgs::msg::Point & a, 
     const geometry_msgs::msg::Point & b, double r);
 ```
-Each comment begins with a `@brief` which summarizes the utility of the function. What is it used for? If it requires some hardcore math, how does it work? And perhaps more importantly, it states any assumptions that are made. 
+Each comment begins with a `@brief` which summarizes the utility of the function. What is it used for? If it requires some hardcore math, how does it work? And perhaps more importantly it states all assumptions that were made. 
 
 > Note how this comment states clearly that the points `a` and `b` are in the robot's reference frame. **This is super important!**
 

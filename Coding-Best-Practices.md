@@ -29,12 +29,12 @@ Ideally, pull requests (PRs) should be less than 500 lines of code. However, lar
 You should title your pull request with the following format.
 
 ```
-[category] Overview of changes
+[category] overview of changes
 ```
 For example, if your PR adds an implementation of the theta* path planning algorithm to the navigation stack, your PR would be titled something like: 
 
 ```
-[navigation] Adds theta* path planning implementation
+[navigation] adds theta* path planning implementation
 ```
 
 This makes it easier to understand what code your PR modifies, and what functionality is added or modified. If your PR is still a work in progress, it should either be a draft PR or have `WIP` as the category.

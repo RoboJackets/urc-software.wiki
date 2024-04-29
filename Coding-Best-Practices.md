@@ -2,7 +2,7 @@ This page talks about coding best practices (according to RoboNav). This is what
 
 ### Comments
 
-Your functions should be commented. We generally put function comments in header (these end in `.hpp`) files. Here's a good example:
+Your functions should be commented. We generally put function comments in header files (these end in `.hpp`). Here's a good example:
 
 ```cpp
 /**

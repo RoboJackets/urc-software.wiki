@@ -1,4 +1,8 @@
-This page talks about coding best practices (according to RoboNav). This is what is expected _before_ your code can be merged into the `master` branch! As our codebase grows, it's important that it is well-documented and easy to use by others. What does that mean? First, your functions should be commented. We generally put function comments in header (these end in `.hpp`) files. Here's a good example:
+This page talks about coding best practices (according to RoboNav). This is what is expected _before_ your code can be merged into the `master` branch! As our codebase grows, it's important that it is well-documented and easy to use by others. 
+
+### Comments
+
+Your functions should be commented. We generally put function comments in header (these end in `.hpp`) files. Here's a good example:
 
 ```cpp
 /**

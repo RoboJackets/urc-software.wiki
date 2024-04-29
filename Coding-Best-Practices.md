@@ -1,0 +1,1 @@
+This page talks about coding best practices (according to RoboNav). This is what is expected _before_ your code can be merged into the `master` branch!

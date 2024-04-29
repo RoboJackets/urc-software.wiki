@@ -21,3 +21,20 @@ Each comment begins with a `@brief` which summarizes the utility of the function
 > Note how this comment states clearly that the points `a` and `b` are in the robot's reference frame. **This is super important!**
 
 The `@brief` tag is followed by a `@param` tag for each argument describing what it is.
+
+### Pull Requests
+
+Ideally, pull requests (PRs) should be less than 500 lines of code. However, large infrastructure changes are an _exception_.
+
+You should title your pull request with the following format.
+
+```
+[category] Overview of changes
+```
+For example, if your PR adds an implementation of the theta* path planning algorithm to the navigation stack, your PR would be titled something like: 
+
+```
+[navigation] Adds theta* path planning implementation
+```
+
+This makes it easier to understand what code your PR modifies, and what functionality is added or modified. If your PR is still a work in progress, it should either be a draft PR or have `WIP` as the category.

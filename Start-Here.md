@@ -4,5 +4,9 @@ The rest of this page will serve as an interactive "lab" that will help familiar
 
 > This lab assumes some knowledge of ROS 2. You should've learned the basics in software training :) If you need a refresher, reference the ROS 2 Humble [documentation](https://docs.ros.org/en/humble/index.html)!
 
+### Control
+
+We use the [ROS 2 Control](https://control.ros.org/rolling/index.html) framework for real-time control of our rover. As a primer, please review [this](https://control.ros.org/rolling/doc/getting_started/getting_started.html#architecture) page, which outlines the architecture of the framework.
+
 
 

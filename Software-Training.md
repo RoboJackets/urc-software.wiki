@@ -19,9 +19,20 @@ Consider the following image. ROS is comprised of a bunch of nodes that **commun
 A _topic_ acts as a "mailbox" for nodes to exchange messages. A node can read from and write to any number of topics. When a node reads from a topic, we say that it _subscribes to_ that topic. When a node writes to a topic, we say that it _publishes to_ that topic.
 
 <p align="center">
-  <img src="https://docs.ros.org/en/humble/_images/Topic-MultiplePublisherandMultipleSubscriber.gif" alt="ROS Graph"/>
+  <img src="https://docs.ros.org/en/humble/_images/Topic-MultiplePublisherandMultipleSubscriber.gif" alt="ROS Topics"/>
 </p>
 
 Let's use an (imperfect) analogy to understand this. You can think of radio transmitters as _nodes_, and radio frequencies as _topics_. Just like how a radio transmitter broadcasts a signal to a specific frequency, a node publishes messages to a specific topic. And just like how a radio receiver can tune in to a specific frequency to receive the signal, a node can subscribe to a specific topic to receive messages. Multiple nodes can publish and subscribe to the same topic, just like how multiple radio transmitters can broadcast to the same frequency and multiple receivers can tune in to that frequency to receive the signal.
 
 > Extended reading: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html.
+
+#### What is a service?
+
+Surprise! Topics aren't the only way that nodes can communicate. Remember, topics operate on a _publisher-subscriber model_. However, services operate on the _request-and-response model_. The ROS 2 documentation probably puts it best.
+> While topics allow nodes to subscribe to data streams and get continual updates, services only provide data when they are specifically called by a client.
+
+<p align="center">
+  <img src="https://docs.ros.org/en/humble/_images/Service-SingleServiceClient.gif" alt="ROS Service"/>
+</p>
+
+Note that there can be many clients nodes using a service, but only _one_ server node providing that service.

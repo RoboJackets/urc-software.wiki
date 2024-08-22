@@ -1,6 +1,6 @@
 _Welcome to software training!_ This page contains materials that we will use to train you with the fundamentals of C++, ROS 2, and robotics theory. We'll start out with some theory, and move into more hands-on training.
 
-### What is ROS?
+## What is ROS?
 
 ROS stands for _Robot Operating System_. However, contrary to the name, ROS is **not** an operating system! Rather, it is a set of software libraries, developer tools, and introspection utilities that help us build robust robot applications.
 
@@ -14,7 +14,7 @@ Consider the following image. ROS is comprised of a bunch of nodes that **commun
   <img src="https://docs.ros.org/en/humble/_images/Nodes-TopicandService.gif" alt="ROS Graph"/>
 </p>
 
-#### What is a topic?
+### What is a topic?
 
 A _topic_ acts as a "mailbox" for nodes to exchange messages. A node can read from and write to any number of topics. When a node reads from a topic, we say that it _subscribes to_ that topic. When a node writes to a topic, we say that it _publishes to_ that topic.
 
@@ -26,7 +26,7 @@ Let's use an (imperfect) analogy to understand this. You can think of radio tran
 
 > Extended reading: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html.
 
-#### What is a service?
+### What is a service?
 
 Surprise! Topics aren't the only way that nodes can communicate. Remember, topics operate on a _publisher-subscriber model_. However, services operate on the _request-and-response model_. The ROS 2 documentation probably puts it best.
 > While topics allow nodes to subscribe to data streams and get continual updates, services only provide data when they are specifically called by a client.
@@ -37,10 +37,30 @@ Surprise! Topics aren't the only way that nodes can communicate. Remember, topic
 
 Note that there can be many clients nodes using a service, but only _one_ server node providing that service.
 
-### ROS tools
+## ROS tools
 
 ROS isn't just a message passing framework! It's complete with some _crazy_ useful developer tools that make debugging a ROS system easier. We'll go over some of those tools in this section.
 
-#### RViz
+### RViz
 
-RViz (short for ROS Visualization) is a 3D visualization tool that allows you to understand the _state of the robot_ in realtime. **It is not a simulator**.
+RViz (short for ROS Visualization) is a 3D visualization tool that allows you to understand the _state of the robot_ in realtime. **It is not a simulator**. RViz simply allows you to subscribe to any number of topics and visualize the data that is being published on them. This includes raw sensor data, joint states, elevation maps, etc. For example, if the state of the robot in the simulator looks like this:
+
+![Gazebo View](https://github.com/user-attachments/assets/a2e901b7-0b89-4143-a940-0835ab13f5ba)
+
+Then the real-time, visualized perception and planning outputs can be visualized in RViz like this:
+
+![RViz View](https://github.com/user-attachments/assets/f260208d-9270-4181-a422-746aacaee6b1)
+
+There are a few things to notice in the screenshot of RViz. The **displays** panel on the left shows what data we are visualizing. You can see the datatype of each topic we're visualizing, and the actual topic path. For example, in this screenshot we're visualizing the costmap in real-time. Thus, we have a `Map` type display and set the topic to `/costmap`.
+
+#### How do you add a new display?
+
+Easy! Simply click the "Add" button at the bottom left of the **displays** panel. This will display a modal with two tabs that look should look something like the following. This allows you to either add a display by type, and manually set the topic in the **displays** panel _or_ add a display by topic, which automatically infers the type of the display. More often then not, the _by topic_ tab is what you'll use.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b45f750-208e-4c59-997e-4fb8dace3416" alt="RViz add panel, by display type" width="600"/>
+  <img src="https://github.com/user-attachments/assets/4269158c-585e-4a57-8297-f3ce50d0e466" alt="RViz add panel, by topic" width="600"/>
+</p>
+
+
+

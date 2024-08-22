@@ -1,4 +1,4 @@
-The rest of this page will serve as an interactive "lab" that will help familiarize you with the codebase. 
+This page will serve as an interactive "lab" that will help familiarize you with the codebase. 
 
 ### Control
 

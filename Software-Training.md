@@ -58,8 +58,8 @@ There are a few things to notice in the screenshot of RViz. The **displays** pan
 Easy! Simply click the "Add" button at the bottom left of the **displays** panel. This will display a modal with two tabs that look should look something like the following. This allows you to either add a display by type, and manually set the topic in the **displays** panel _or_ add a display by topic, which automatically infers the type of the display. More often then not, the _by topic_ tab is what you'll use.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7b45f750-208e-4c59-997e-4fb8dace3416" alt="RViz add panel, by display type" width="50%"/>
-  <img src="https://github.com/user-attachments/assets/4269158c-585e-4a57-8297-f3ce50d0e466" alt="RViz add panel, by topic" width="50%"/>
+  <img src="https://github.com/user-attachments/assets/7b45f750-208e-4c59-997e-4fb8dace3416" alt="RViz add panel, by display type" width="49%"/>
+  <img src="https://github.com/user-attachments/assets/4269158c-585e-4a57-8297-f3ce50d0e466" alt="RViz add panel, by topic" width="49%"/>
 </p>
 
 

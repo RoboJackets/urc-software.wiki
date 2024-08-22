@@ -1,6 +1,6 @@
 _Welcome to RoboNav!_ We compete in the [University Rover Challenge (URC)](https://urc.marssociety.org/) that challenges us to design and build an autonomous Mars rover prototype. As a first step, read through the [2024 rulebook](https://urc.marssociety.org/home/requirements-guidelines) to familiarize yourself with the competition requirements.
 
-The rest of this page contains links to the curriculum, documentation, and exercises you should review before contributing to our codebase. We _strongly_ recommend going through this in its entirety.
+The rest of this page contains links to the curriculum, documentation, and exercises you should review before contributing to our codebase. **We _strongly_ recommend going through this in its entirety.**
 
 1. First, review our [ROS fundamentals](ROS-Fundamentals) curriculum. This page provides a theoretical overview of ROS and walks you through writing your first ROS package.
 2. Finally, complete our [codebase walkthrough](Codebase-Walkthrough). This will help familiarize you with the existing code in the repository. If you ever need help finding something in the repository, this document should be your first stop.

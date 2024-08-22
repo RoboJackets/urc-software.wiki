@@ -1,6 +1,6 @@
 We compete in the [University Rover Challenge (URC)](https://urc.marssociety.org/) that challenges us to design and build an autonomous Mars rover prototype. As a first step, read through the [2024 rulebook](https://urc.marssociety.org/home/requirements-guidelines) to familiarize yourself with the competition requirements.
 
-> If you haven't been through [software training](Sofware-Training) yet, please complete that before continuing on this page.
+> If you haven't been through [software training](Software-Training) yet, please complete that before continuing on this page.
 
 The rest of this page will serve as an interactive "lab" that will help familiarize you with the codebase. We _strongly_ recommend going through this in its entirety.
 

@@ -2,7 +2,7 @@ _Welcome to RoboNav!_ We compete in the [University Rover Challenge (URC)](https
 
 The rest of this page contains link to the various curriculum, documentation, and exercises you should review before contributing to our codebase. We _strongly_ recommend going through this in its entirety.
 
-1. First, review our [ROS fundamentals](ROS-Fundamentals) curriculum. This page provides a theoretical overview of ROS and walks you through writing your first ROS package!
+1. First, review our [ROS fundamentals](ROS-Fundamentals) curriculum. This page provides a theoretical overview of ROS and walks you through writing your first ROS package.
 
 
 

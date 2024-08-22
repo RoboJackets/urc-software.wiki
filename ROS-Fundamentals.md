@@ -6,6 +6,7 @@ ROS stands for _Robot Operating System_. However, contrary to the name, ROS is *
 
 Perhaps the most important thing that ROS gives us is the ability to organize our software into a group of "subsystems" called _nodes_ that send and receive data between themselves (called **messages**). According to the ROS documentation, nodes serve a _singular, modular purpose._ For example, publishing camera data or sending command velocities to firmware.
 
+> [!NOTE]
 > You've probably noticed something. We have nodes that send/receive messages between themselves. We can say that two nodes that communicate with each other have an edge between them. So that means ROS is structured like a graph! You'll likely hear this terminology a lot.
 
 Consider the following image. ROS is comprised of a bunch of nodes that **communicate and process** data in real time. We'll go over what "topics" and "services" are next.

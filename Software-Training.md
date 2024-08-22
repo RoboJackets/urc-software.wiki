@@ -1,4 +1,4 @@
-_Welcome to RoboNav!_ This page contains materials that we will use to train you with the fundamentals of C++, ROS 2, and robotics theory.
+_Welcome to software training!_ This page contains materials that we will use to train you with the fundamentals of C++, ROS 2, and robotics theory.
 
 ### What is ROS?
 

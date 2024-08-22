@@ -36,3 +36,11 @@ Surprise! Topics aren't the only way that nodes can communicate. Remember, topic
 </p>
 
 Note that there can be many clients nodes using a service, but only _one_ server node providing that service.
+
+### ROS tools
+
+ROS isn't just a message passing framework! It's complete with some _crazy_ useful developer tools that make debugging a ROS system easier. We'll go over some of those tools in this section.
+
+#### RViz
+
+RViz (short for ROS Visualization) is a 3D visualization tool that allows you to understand the _state of the robot_ in realtime. **It is not a simulator**.

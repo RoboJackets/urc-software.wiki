@@ -62,5 +62,14 @@ Easy! Simply click the "Add" button at the bottom left of the **displays** panel
   <img src="https://github.com/user-attachments/assets/4269158c-585e-4a57-8297-f3ce50d0e466" alt="RViz add panel, by topic" width="49%"/>
 </p>
 
+### Gazebo
+
+In the previous section, you saw an image of our rover in simulation. We use [Gazebo](https://gazebosim.org/home) to simulate our robot and terrain! Gazebo is a high-fidelity physics and sensor simulator that plugs seamlessly into ROS.
+
+> Read about the full list of features Gazebo provides here: https://gazebosim.org/features.
+
+![image](https://github.com/user-attachments/assets/923434f9-3f3f-4856-a593-592e1e00a00b)
+
+
 
 

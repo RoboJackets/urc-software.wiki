@@ -74,6 +74,8 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 ![image](https://github.com/user-attachments/assets/923434f9-3f3f-4856-a593-592e1e00a00b)
 
+## ROS CLI
+
 
 
 

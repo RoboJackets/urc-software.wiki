@@ -76,6 +76,8 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 ## ROS CLI
 
+> The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.
+
 ## Writing a ROS package
 
-
+You're now ready to write some code!

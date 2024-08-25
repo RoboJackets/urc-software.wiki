@@ -1,5 +1,8 @@
 _Welcome to software training!_ This page contains materials that we will use to train you on the fundamentals of ROS 2. We'll start out with some theory, and move into more hands-on training. We encourage reading this document in its **entirety.**
 
+>[!TIP]
+> Go to https://docs.ros.org/en/humble/index.html. Bookmark it. You'll use it _a ton_.
+
 ## What is ROS?
 
 ROS stands for _Robot Operating System_. However, contrary to the name, ROS is **not** an operating system! Rather, it is a set of software libraries, developer tools, and introspection utilities that help us build robust robot applications.

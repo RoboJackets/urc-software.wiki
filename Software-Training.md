@@ -4,7 +4,7 @@ The rest of this page contains links to the curriculum, documentation, and exerc
 
 1. If you've worked with C++ before, skip this step. Otherwise, https://www.learncpp.com/ is probably the best resource to learn C++. We recommend going through all chapters _except_ 3, 9, 17, and 23. However, if you have the time and motivation, go through everything!
 
-2. First, review our [ROS fundamentals](ROS-Fundamentals) curriculum. This page provides a theoretical overview of ROS and walks you through writing your first ROS package.
+2. Review our [ROS fundamentals](ROS-Fundamentals) curriculum. This page provides a theoretical overview of ROS and walks you through writing your first ROS package.
 
 3. Finally, complete our [codebase walkthrough](Codebase-Walkthrough). This will help familiarize you with the existing code in the repository. If you ever need help finding something in the repository, this document should be your first stop.
 

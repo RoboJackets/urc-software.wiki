@@ -1,6 +1,6 @@
 This page will serve as an interactive "lab" that will help familiarize you with the codebase. 
 
-### Control
+## Control
 
 We use the [ROS 2 Control](https://control.ros.org/rolling/index.html) framework for real-time control of our rover. As a primer, please review [this](https://control.ros.org/rolling/doc/getting_started/getting_started.html#architecture) page first, which outlines the architecture of the framework.  
 **Hardware Interfaces**
@@ -11,4 +11,4 @@ We use the [ROS 2 Control](https://control.ros.org/rolling/index.html) framework
 * We only have one controller, the `rover_drivetrain_controller`, which is a copy of the previously implemented `DiffDriveController` from the `ros2_controllers` packages. It is specified at [urc_bringup/config/controller_config.yaml](https://github.com/RoboJackets/urc-software/blob/master/urc_bringup/config/controller_config.yaml).  
 
 
- ### Navigation
+ ## Navigation

@@ -5,5 +5,5 @@ The rest of this page contains links to the curriculum, documentation, and exerc
 1. First, review our [ROS fundamentals](ROS-Fundamentals) curriculum. This page provides a theoretical overview of ROS and walks you through writing your first ROS package.
 2. Finally, complete our [codebase walkthrough](Codebase-Walkthrough). This will help familiarize you with the existing code in the repository. If you ever need help finding something in the repository, this document should be your first stop.
 
-3. (Optional) For a more in-depth lesson on any robotics, C++, or ROS topic, please refer to the Robonav [old software training](https://github.com/RoboJackets/software-training-old/blob/main/Syllabus.md#video-schedule) series.
+3. (Optional) For a more in-depth lesson on any topic related to C++, ROS, or robotics theory, please refer to the Robonav [old software training](https://github.com/RoboJackets/software-training-old/blob/main/Syllabus.md#video-schedule) series.
 

@@ -1,4 +1,4 @@
-_Welcome to software training!_ This page contains materials that we will use to train you with the fundamentals of C++, ROS 2, and robotics theory. We'll start out with some theory, and move into more hands-on training. We encourage reading this document in its **entirety.**
+_Welcome to software training!_ This page contains materials that we will use to train you with the fundamentals of ROS 2. We'll start out with some theory, and move into more hands-on training. We encourage reading this document in its **entirety.**
 
 ## What is ROS?
 

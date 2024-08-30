@@ -97,8 +97,8 @@ Thus, the structure of a simple package could look like this.
  my_package
  ├── CMakeLists.txt
  ├── package.xml
- └── src
-     └── my_node.hpp
+ ├── src
+ │   └── my_node.hpp
  └── include
      └── my_node.cpp
 ```

@@ -80,4 +80,25 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 ## Writing a ROS package
 
-You're now ready to write some code! First things first, we need to _create_ a package.
+You're now ready to write some code! But, what is a package. The ROS 2 documentation defines it as the most basic "organizational unit" of ROS code. A package may contain one or more ROS nodes, a ROS-independent library, or anything else that constitutes a _useful_ module.
+
+> [!NOTE]
+> From the ROS documentation: _In general, ROS packages follow a "Goldilocks" principle: enough functionality to be useful, but not too much that the package is heavyweight and difficult to use from other software._
+
+Each ROS package must contain a _minimum_ set of contents to be considered a package. These are:
+* `CMakeLists.txt` — This file describes _how_ to build the code in your package. Specifically, it contains a set of directives that describe the libraries, source files, and dependencies needed to build the package. 
+* `include/` — This directory contains the public header (`.hpp`) files for the package.
+* `package.xml` — This file contains some metadata for the package that `colcon` (the ROS build tool) should know. The most important part is _what other packages this package is dependent on_. This helps with automating packaging.
+* `src/` — This directory contains the source (`.cpp`) files for the package.
+
+Thus, the structure of a simple package could look like this.
+
+```
+ my_package
+ ├── CMakeLists.txt
+ ├── package.xml
+ └── src
+     └── my_node.hpp
+ └── include
+     └── my_node.cpp
+```

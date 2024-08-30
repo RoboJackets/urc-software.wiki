@@ -80,4 +80,4 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 ## Writing a ROS package
 
-You're now ready to write some code!
+You're now ready to write some code! First things first, we need to _create_ a package.

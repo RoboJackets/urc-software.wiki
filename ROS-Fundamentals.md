@@ -105,5 +105,10 @@ Thus, the structure of a simple package could look like this.
 
 While we could build out this directory structure by hand, there's a handy CLI command that we could use to do this for us!
 ```
-ros2 pkg create package_name --build-type ament_cmake --dependencies DEPENDENCIES --library-name LIBRARY_NAME
+ros2 pkg create package_name --build-type ament_cmake --dependencies DEPENDENCIES --node-name NODE_NAME
 ```
+
+Let's break this down. The `--build-type` flag should be either `ament_cmake` or `ament_python`. The `--dependencies` flag can be used to list package dependencies, and will automatically add the appropriate `find_package` directives in `CMakeLists.txt` and `<depend>` tags in `package.xml`. Finally, the `--node-name` flag can be used to automatically add an empty executable file to `src/` with that name.
+
+>[!NOTE]
+> A full list of options can be seen by running `ros2 pkg create -h` in your terminal. The `-h` flag can be used with almost any `ros2` command to get more information about its usage.

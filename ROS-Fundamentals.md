@@ -107,7 +107,7 @@ Thus, the structure of a simple package could look like this.
 
 While we could build out this directory structure by hand, there's a handy CLI tool that we could use to do this for us!
 ```
-ros2 pkg create package_name --build-type ament_cmake --dependencies DEPENDENCIES --node-name NODE_NAME
+ros2 pkg create PACKAGE_NAME --build-type BUILD_TYPE --dependencies DEPENDENCIES --node-name NODE_NAME
 ```
 
 Let's break this down. 

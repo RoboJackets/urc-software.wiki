@@ -80,10 +80,12 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 ## Writing a ROS package
 
-You're now ready to write some code! But, what is a package. The ROS 2 documentation defines it as the most basic "organizational unit" of ROS code. A package may contain one or more ROS nodes, a ROS-independent library, or anything else that constitutes a _useful_ module.
+You're now ready to write some code! But, what is a package? The ROS 2 documentation defines it as the most basic "organizational unit" of ROS code. A package may contain one or more ROS nodes, a ROS-independent library, or anything else that constitutes a _useful_ module.
 
 > [!NOTE]
 > From the ROS documentation: _In general, ROS packages follow a "Goldilocks" principle: enough functionality to be useful, but not too much that the package is heavyweight and difficult to use from other software._
+
+### Creating a package
 
 Each ROS package must contain a _minimum_ set of contents to be considered a package. These are:
 * `CMakeLists.txt` — This file describes _how_ to build the code in your package. Specifically, it contains a set of directives that describe the libraries, source files, and dependencies needed to build the package. 
@@ -108,7 +110,10 @@ While we could build out this directory structure by hand, there's a handy CLI c
 ros2 pkg create package_name --build-type ament_cmake --dependencies DEPENDENCIES --node-name NODE_NAME
 ```
 
-Let's break this down. The `--build-type` flag should be either `ament_cmake` or `ament_python`. The `--dependencies` flag can be used to list package dependencies, and will automatically add the appropriate `find_package` directives in `CMakeLists.txt` and `<depend>` tags in `package.xml`. Finally, the `--node-name` flag can be used to automatically add an empty executable file to `src/` with that name.
+Let's break this down. 
+* The `--build-type` flag should be either `ament_cmake` or `ament_python` depending on if the package will contain C++ or Python source code.
+* The `--dependencies` flag can be used to list package dependencies. Specifying this option will automatically add the appropriate `find_package` directives in `CMakeLists.txt` and `<depend>` tags in `package.xml`. 
+* Finally, the `--node-name` flag can be used to automatically add an empty executable file to `src/` with the specified name.
 
 >[!NOTE]
-> A full list of options can be seen by running `ros2 pkg create -h` in your terminal. The `-h` flag can be used with almost any `ros2` command to get more information about its usage.
+> A full list of options can be seen by running `ros2 pkg create -h` in your terminal. The `-h` flag can be used with almost any `ros2` command to get more information about its usage. **If you're confused on how to use a command, `-h` is your best friend.**

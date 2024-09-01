@@ -105,7 +105,7 @@ Thus, the structure of a simple package could look like this.
      └── my_node.cpp
 ```
 
-While we could build out this directory structure by hand, there's a handy CLI command that we could use to do this for us!
+While we could build out this directory structure by hand, there's a handy CLI tool that we could use to do this for us!
 ```
 ros2 pkg create package_name --build-type ament_cmake --dependencies DEPENDENCIES --node-name NODE_NAME
 ```

@@ -100,9 +100,9 @@ Thus, the structure of a simple package could look like this.
  ├── CMakeLists.txt
  ├── package.xml
  ├── src
- │   └── my_node.hpp
+ │   └── my_node.cpp
  └── include
-     └── my_node.cpp
+     └── my_node.hpp
 ```
 
 While we could build out this directory structure by hand, there's a handy CLI tool that we could use to do this for us!

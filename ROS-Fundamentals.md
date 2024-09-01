@@ -117,3 +117,40 @@ Let's break this down.
 
 >[!NOTE]
 > A full list of options can be seen by running `ros2 pkg create -h` in your terminal. The `-h` flag can be used with almost any `ros2` command to get more information about its usage. **If you're confused on how to use a command, `-h` is your best friend.**
+
+### Adding a node
+
+Let's create our first node. First, create a package with the following command:
+```
+ros2 pkg create --build-type ament_cmake --node-name greeter chatter
+```
+
+This should create a package called `chatter` with a source file `greeter.cpp` created in the `src/` directory. Here are some requirements for the simple node that we're going to create.
+* Must subscribe to topic `/name`. Another node will publish the name of a user to this topic.
+* Must publish the string _Hello, [name]. Nice to meet you!_ to topic `/greeting` 
+
+In general, we always write a header (`.hpp`) file for each source file. This does not get automatically created when you use the `--node-name` flag, so you have to create it! At the root of your package, run `touch include/greeter.hpp` and `rm -r include/chatter`. This will create `greeter.hpp` and remove the extra `chatter/` directory that was generated. Then, copy the following "skeleton" into `greeter.hpp` and `greeter.cpp`, respectively.
+
+```cpp
+#ifndef GREETER_HPP_
+#define GREETER_HPP_
+
+#include <rclcpp/rclcpp.hpp>
+
+namespace chatter
+{
+
+class Greeter : public rclcpp::Node
+{
+public:
+  explicit Greeter(const rclcpp::NodeOptions & options);
+  ~Greeter();
+
+private:
+  std::string name_;
+};
+
+} // namespace chatter
+
+#endif // GREETER_HPP_
+```

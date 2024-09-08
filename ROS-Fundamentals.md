@@ -80,10 +80,12 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 There's a _lot_ of cool ROS command-line tools that you'll run into as you develop ROS software. These are just the most important ones.
 
-| **Command**                    | **Usage**                                                                                           |
-|--------------------------------|-----------------------------------------------------------------------------------------------------|
-| `ros2 topic list`              | This command is used to list all ROS 2 topics that are currently being published or subscribed to. If you want more information about a specific topic, `ros2 topic info <topic_name>` is your friend.  |
+| **Command**                        | **Usage**                                                                                           |
+|------------------------------------|-----------------------------------------------------------------------------------------------------|
+| `ros2 topic list`                  | This command is used to list all ROS 2 topics that are currently being published or subscribed to. If you want more information about a specific topic, `ros2 topic info <topic_name>` is your friend.  |
 | `ros2 topic echo <topic_name>` | This command is used to print data that is currently being published to `topic_name` in real-time.  |
+| `rqt_graph` | This one is super cool. It brings up a visualization of the _current ROS graph._ This shows all currently running nodes, services, and the connections between them. |
+| `colcon build --symlink-install`    | This command builds all of our robot code. Why `--symlink-install`? This flag allows you to modify python code _without_ having to re-build everything, and leads to better error linking for C++ files. |
 
 ## Writing a ROS package
 

@@ -153,6 +153,25 @@ private:
 
 #endif // GREETER_HPP_
 ```
+
+```cpp
+#include "greeter.hpp"
+
+namespace chatter {
+
+Greeter::Greeter(const rclcpp::NodeOptions & options) : Node("greeter", options)
+{
+  RCLCPP_INFO(this->get_logger(), "Greeter node has been started.");
+}
+
+Greeter::~Greeter() {}
+
+} // namespace chatter
+
+#include <rclcpp_components/register_node_macro.hpp>
+RCLCPP_COMPONENTS_REGISTER_NODE(chatter::Greeter)
+```
+
 ## ROS CLI
 
 > The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.

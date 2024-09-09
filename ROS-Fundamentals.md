@@ -172,6 +172,17 @@ Greeter::~Greeter() {}
 RCLCPP_COMPONENTS_REGISTER_NODE(chatter::Greeter)
 ```
 
+At this point, your package should look like this:
+```
+ my_package
+ ├── CMakeLists.txt
+ ├── package.xml
+ ├── src
+ │   └── greeter.cpp
+ └── include
+     └── greeter.hpp
+```
+
 ## ROS CLI
 
 > The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.

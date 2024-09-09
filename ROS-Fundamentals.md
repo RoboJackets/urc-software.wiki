@@ -82,10 +82,10 @@ There's a _lot_ of cool ROS command-line tools that you'll run into as you devel
 
 | **Command**                        | **Usage**                                          |
 |------------------------------------|----------------------------------------------------|
-| `ros2 topic list`                  | This command is used to list all ROS 2 topics that are currently being published or subscribed to. If you want more information about a specific topic, `ros2 topic info <topic_name>` is your friend.  |
+| `ros2 topic list` | This command is used to list all ROS 2 topics that are currently being published or subscribed to. If you want more information about a specific topic, `ros2 topic info <topic_name>` is your friend.  |
 | `ros2 topic echo <topic_name>` | This command is used to print data that is currently being published to `topic_name` in real-time.  |
 | `rqt_graph` | This one is super cool. It brings up a visualization of the _current ROS graph._ This shows all currently running nodes, services, and the connections between them. |
-| `colcon build --symlink-install`    | This command builds all of our robot code. Why `--symlink-install`? This flag allows you to modify python code _without_ having to re-build everything, and leads to better error linking for C++ files. |
+| `colcon build --symlink-install` | This command builds all of our robot code. Why `--symlink-install`? This flag allows you to modify python code _without_ having to re-build everything, and leads to better error linking for C++ files. Another cool flag is `--packages-up-to <package_name>`, which will build a single package and all of its dependencies. Other useful package-related flags can be found [here](https://colcon.readthedocs.io/en/released/reference/package-selection-arguments.html).|
 
 ## Writing a ROS package
 
@@ -118,6 +118,9 @@ While we could build out this directory structure by hand, there's a handy CLI t
 ```
 ros2 pkg create PACKAGE_NAME --build-type BUILD_TYPE --dependencies DEPENDENCIES --node-name NODE_NAME
 ```
+
+> [!IMPORTANT]
+> This command should be run inside of a ROS workspace's `src/` directory. While `colcon` searches all sub-directories of a workspace to find packages, it's best practice to put them in a directory called `src/`. For the sake of this exercise, run this in the workspace you set up for our codebase.
 
 Let's break this down. 
 * The `--build-type` flag should be either `ament_cmake` or `ament_python` depending on if the package will contain C++ or Python source code.

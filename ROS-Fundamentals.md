@@ -74,19 +74,6 @@ In the previous section, you saw an image of our rover in simulation. We use [Ga
 
 ![image](https://github.com/user-attachments/assets/923434f9-3f3f-4856-a593-592e1e00a00b)
 
-## ROS CLI
-
-> The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.
-
-There's a _lot_ of cool ROS command-line tools that you'll run into as you develop ROS software. These are just the most important ones.
-
-| **Command**                        | **Usage**                                          |
-|------------------------------------|----------------------------------------------------|
-| `ros2 topic list` | This command is used to list all ROS 2 topics that are currently being published or subscribed to. If you want more information about a specific topic, `ros2 topic info <topic_name>` is your friend.  |
-| `ros2 topic echo <topic_name>` | This command is used to print data that is currently being published to `topic_name` in real-time.  |
-| `rqt_graph` | This one is super cool. It brings up a visualization of the _current ROS graph._ This shows all currently running nodes, services, and the connections between them. |
-| `colcon build --symlink-install` | This command builds all of our robot code. Why `--symlink-install`? This flag allows you to modify python code _without_ having to re-build everything, and leads to better error linking for C++ files. Another cool flag is `--packages-up-to <package_name>`, which will build a single package and all of its dependencies. Other useful package-related flags can be found [here](https://colcon.readthedocs.io/en/released/reference/package-selection-arguments.html).|
-
 ## Writing a ROS package
 
 You're now ready to write some code! But, what is a package? The ROS 2 documentation defines it as the most basic "organizational unit" of ROS code. A package may contain one or more ROS nodes, a ROS-independent library, or anything else that constitutes a _useful_ module.
@@ -166,3 +153,15 @@ private:
 
 #endif // GREETER_HPP_
 ```
+## ROS CLI
+
+> The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.
+
+There's a _lot_ of cool ROS command-line tools that you'll run into as you develop ROS software. These are just the most important ones.
+
+| **Command**                        | **Usage**                                          |
+|------------------------------------|----------------------------------------------------|
+| `ros2 topic list` | This command is used to list all ROS 2 topics that are currently being published or subscribed to. If you want more information about a specific topic, `ros2 topic info <topic_name>` is your friend.  |
+| `ros2 topic echo <topic_name>` | This command is used to print data that is currently being published to `topic_name` in real-time.  |
+| `rqt_graph` | This one is super cool. It brings up a visualization of the _current ROS graph._ This shows all currently running nodes, services, and the connections between them. |
+| `colcon build --symlink-install` | This command builds all of our robot code. Why `--symlink-install`? This flag allows you to modify python code _without_ having to re-build everything, and leads to better error linking for C++ files. Another cool flag is `--packages-up-to <package_name>`, which will build a single package and all of its dependencies. Other useful package-related flags can be found [here](https://colcon.readthedocs.io/en/released/reference/package-selection-arguments.html).|

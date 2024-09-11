@@ -183,6 +183,42 @@ At this point, your package should look like this:
      └── greeter.hpp
 ```
 
+Now, navigate to the top-level directory of your workspace and build your package using `colcon build --symlink-install --packages-up-to chatter`. You _should_ get an error! That's because we haven't defined the correct dependencies and build rules in our `CMakeLists.txt` and `package.xml` files! Let's do that now.
+
+> If you didn't get an error... let's just say you should _definitely_ go buy a lottery ticket or something!
+
+```cmake
+cmake_minimum_required(VERSION 3.8)
+project(chatter)
+
+find_package(rclcpp REQUIRED)
+find_package(rclcpp_components REQUIRED)
+find_package(ament_cmake REQUIRED)
+
+include_directories(
+  include
+)
+
+add_library(${PROJECT_NAME} SHARED
+  src/greeter.cpp
+)
+
+set(dependencies
+  rclcpp
+  rclcpp_components
+)
+
+ament_target_dependencies(${PROJECT_NAME}
+  ${dependencies}
+)
+
+rclcpp_components_register_node(
+  ${PROJECT_NAME}
+  PLUGIN "chatter::Greeter"
+  EXECUTABLE ${PROJECT_NAME}_Greeter
+)
+```
+
 ## ROS CLI
 
 > The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.

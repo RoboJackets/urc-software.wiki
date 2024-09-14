@@ -158,7 +158,7 @@ private:
 
 Note a few things here. 
 * When creating a node class, you must inherit from `rclcpp::Node`. This is the single point of entry for creating publishers, subscribers, servers, and clients. 
-* We make use of header guards to prevent duplicate definitions. See https://www.learncpp.com/cpp-tutorial/header-guards/ for more information.
+* We make use of header guards to prevent duplicate definitions. See [this link](https://www.learncpp.com/cpp-tutorial/header-guards/) for more information.
 * We nest our node class within a namespace. While namespaces are primarily used to prevent naming conflicts in large projects, we mostly use them for organization purposes. **Generally, we define a namespace with the same name as the package.**
 
 > [!WARNING]
@@ -184,7 +184,7 @@ Greeter::~Greeter() {}
 RCLCPP_COMPONENTS_REGISTER_NODE(chatter::Greeter)
 ```
 
-The most important thing here is the `RCLCPP_COMPONENTS_REGISTER_NODE` macro.
+The most important thing here is the `RCLCPP_COMPONENTS_REGISTER_NODE` macro. Calling this macro allows you to register your node class as a component which can dynamically be loaded into a process at runtime. This idea falls under the ROS "Composition" paradigm. If you're curious, you can read more about it [here](https://docs.ros.org/en/humble/Concepts/Intermediate/About-Composition.html).
 
 At this point, your package should look like this:
 ```
@@ -199,7 +199,7 @@ At this point, your package should look like this:
 
 Now, navigate to the top-level directory of your workspace and build your package using `colcon build --symlink-install --packages-up-to chatter`. You _should_ get an error! That's because we haven't defined the correct dependencies and build rules in our `CMakeLists.txt` and `package.xml` files! Let's do that now.
 
-> If you didn't get an error... let's just say you should _definitely_ go buy a lottery ticket or something!
+> If you didn't get an error... well, let's just say you should _definitely_ go buy a lottery ticket or something!
 
 ```cmake
 cmake_minimum_required(VERSION 3.8)

@@ -128,7 +128,9 @@ This should create a package called `chatter` with a source file `greeter.cpp` c
 * Must subscribe to topic `/name`. Another node will publish the name of a user to this topic.
 * Must publish the string _Hello, [name]. Nice to meet you!_ to topic `/greeting` 
 
-In general, we always write a header (`.hpp`) file for each source file. This does not get automatically created when you use the `--node-name` flag, so you have to create it! At the root of your package, run `touch include/greeter.hpp` and `rm -r include/chatter`. This will create `greeter.hpp` and remove the extra `chatter/` directory that was generated. Then, copy the following "skeleton" into `greeter.hpp` and `greeter.cpp`, respectively.
+In general, we always write a header (`.hpp`) file for each source file. This does not get automatically created when you use the `--node-name` flag, so you have to create it! At the root of your package, run `touch include/greeter.hpp` and `rm -r include/chatter`. This will create `greeter.hpp` and remove the extra `chatter/` directory that was generated. 
+
+Copy the following "skeleton" into `greeter.hpp`. Remember, header files generally contain declarations. A _copy_ of the header file can then be directly inserted into a `.cpp` file that requires the declarations using the `#include` preprocessor directive.
 
 ```cpp
 #ifndef GREETER_HPP_
@@ -154,6 +156,16 @@ private:
 #endif // GREETER_HPP_
 ```
 
+Note a few things here. 
+* When creating a node class, you must inherit from `rclcpp::Node`. This is the single point of entry for creating publishers, subscribers, servers, and clients. 
+* We make use of header guards to prevent duplicate definitions. See https://www.learncpp.com/cpp-tutorial/header-guards/ for more information.
+* We nest our node class within a namespace. While namespaces are primarily used to prevent naming conflicts in large projects, we mostly use them for organization purposes. **Generally, we define a namespace with the same name as the package.**
+
+> [!WARNING]
+> You may be tempted to use the `using namespace` directive for a namespace from which you use a lot of functions. For example, `std`. **Do not do this.** See [this link](https://stackoverflow.com/questions/1452721/whats-the-problem-with-using-namespace-std) if you're curious as to why.
+
+Now, copy the following snippet into `greeter.cpp`.
+
 ```cpp
 #include "greeter.hpp"
 
@@ -171,6 +183,8 @@ Greeter::~Greeter() {}
 #include <rclcpp_components/register_node_macro.hpp>
 RCLCPP_COMPONENTS_REGISTER_NODE(chatter::Greeter)
 ```
+
+The most important thing here is the `RCLCPP_COMPONENTS_REGISTER_NODE` macro.
 
 At this point, your package should look like this:
 ```

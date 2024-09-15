@@ -206,7 +206,7 @@ At this point, your package should look like this:
 
 Now, navigate to the top-level directory of your workspace and build your package using `colcon build --symlink-install --packages-up-to chatter`. _You should get an error!_ That's because we haven't defined the correct dependencies and build rules in our `CMakeLists.txt` and `package.xml` files! Let's do that now.
 
-> If you didn't get an error... well, let's just say you should _definitely_ go buy a lottery ticket or something!
+> If you didn't get an error... well, let's just say you should _definitely_ go buy a lottery ticket or something! Please come and talk to us so we can figure out why you didn't get one.
 
 ```cmake
 cmake_minimum_required(VERSION 3.8)

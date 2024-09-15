@@ -208,6 +208,8 @@ Now, navigate to the top-level directory of your workspace and build your packag
 
 > If you didn't get an error... well, let's just say you should _definitely_ go buy a lottery ticket or something! Please come and talk to us so we can figure out why you didn't get one.
 
+Copy the following code into your `CMakeLists.txt` file.
+
 ```cmake
 cmake_minimum_required(VERSION 3.8)
 project(chatter)

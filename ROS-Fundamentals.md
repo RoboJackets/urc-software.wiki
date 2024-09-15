@@ -55,7 +55,7 @@ Then the real-time, visualized perception and planning outputs can be visualized
 
 ![RViz View](https://github.com/user-attachments/assets/f260208d-9270-4181-a422-746aacaee6b1)
 
-There are a few things to notice in the screenshot of RViz. The **displays** panel on the left shows what data we are visualizing. You can see the datatype of each topic we're visualizing, and the actual topic path. For example, in this screenshot we're visualizing the costmap in real-time. Thus, we have a `Map` type display and set the topic to `/costmap`.
+There are a few things to notice in the screenshot of RViz. The **displays** panel on the left shows what data we are visualizing. You can see the datatype of each topic we're visualizinghttps://docs.ros.org/en/foxy/Concepts/About-Logging.html, and the actual topic path. For example, in this screenshot we're visualizing the costmap in real-time. Thus, we have a `Map` type display and set the topic to `/costmap`.
 
 #### How do you add a new display?
 
@@ -162,7 +162,7 @@ Note a few things here.
 * We nest our node class within a namespace. While namespaces are primarily used to prevent naming conflicts in large projects, we mostly use them for organization purposes. **Generally, we define a namespace with the same name as the package.**
 
 > [!WARNING]
-> You may be tempted to use the `using namespace` directive for a namespace from which you use a lot of functions. For example, `std`. **Do not do this.** See [this link](https://stackoverflow.com/questions/1452721/whats-the-problem-with-using-namespace-std) if you're curious as to why.
+> You may be tempted to use the `using namespace` directive for a namespace from which you use a lot of functions. For example, `std`. **Do not do this!** See [this link](https://stackoverflow.com/questions/1452721/whats-the-problem-with-using-namespace-std) if you're curious as to why.
 
 Now, copy the following snippet into `greeter.cpp`.
 
@@ -186,12 +186,12 @@ RCLCPP_COMPONENTS_REGISTER_NODE(chatter::Greeter)
 
 The most important thing here is the `RCLCPP_COMPONENTS_REGISTER_NODE` macro. Calling this macro allows you to register your node class as a component which can dynamically be loaded into a process at runtime. This idea falls under the ROS "Composition" paradigm. If you're curious, you can read more about it [here](https://docs.ros.org/en/humble/Concepts/Intermediate/About-Composition.html).
 
-In the definition of the constuctor, we call the super constructor of `rclcpp::Node`. We also call `RCLCPP_INFO()` to log the string "Greeter node has been started" to the console when the node is constructor. The first parameter _must_ be a `rclcpp::Logger` object. We can access the node's logger object using `this->get_logger()`.
+In the definition of the constuctor, we call the super constructor of `rclcpp::Node`. We also call `RCLCPP_INFO()` to log the string "Greeter node has been started" to the console when the node is constructor. The first parameter must be a `rclcpp::Logger` object. Generally, we use the node's logger object which can be accessed using `this->get_logger()`.
 
 > [!NOTE]
 > **From the ROS documentation:** Log messages have a severity level associated with them: `DEBUG`, `INFO`, `WARN`, `ERROR` or `FATAL`, in ascending order. Each node has a logger associated with it that automatically includes the node's name and namespace.
 >
-> Calling `RCLCPP_INFO()` will log a message with the `INFO` severity level. Calling `RCLCPP_DEBUG()` will log a message with the `DEBUG` severity level, and so on. Read more about logging in ROS 2 [here](https://docs.ros.org/en/foxy/Concepts/About-Logging.html).
+> Calling `RCLCPP_INFO()` will log a message with the `INFO` severity level, calling `RCLCPP_DEBUG()` will log a message with the `DEBUG` severity level, and so on. Read more about logging in ROS 2 [here](https://docs.ros.org/en/foxy/Concepts/About-Logging.html).
 
 At this point, your package should look like this:
 ```
@@ -204,7 +204,7 @@ At this point, your package should look like this:
      └── greeter.hpp
 ```
 
-Now, navigate to the top-level directory of your workspace and build your package using `colcon build --symlink-install --packages-up-to chatter`. You _should_ get an error! That's because we haven't defined the correct dependencies and build rules in our `CMakeLists.txt` and `package.xml` files! Let's do that now.
+Now, navigate to the top-level directory of your workspace and build your package using `colcon build --symlink-install --packages-up-to chatter`. _You should get an error!_ That's because we haven't defined the correct dependencies and build rules in our `CMakeLists.txt` and `package.xml` files! Let's do that now.
 
 > If you didn't get an error... well, let's just say you should _definitely_ go buy a lottery ticket or something!
 

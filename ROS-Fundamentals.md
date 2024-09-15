@@ -157,7 +157,7 @@ private:
 ```
 
 Note a few things here. 
-* When creating a node class, you must inherit from `rclcpp::Node`. This is the single point of entry for creating publishers, subscribers, servers, and clients. 
+* When creating a node class, you must inherit from `rclcpp::Node` and declare a public constructor and destructor for the class. This is the single point of entry for creating publishers, subscribers, servers, and clients.
 * We make use of header guards to prevent duplicate definitions. See [this link](https://www.learncpp.com/cpp-tutorial/header-guards/) for more information.
 * We nest our node class within a namespace. While namespaces are primarily used to prevent naming conflicts in large projects, we mostly use them for organization purposes. **Generally, we define a namespace with the same name as the package.**
 
@@ -185,6 +185,13 @@ RCLCPP_COMPONENTS_REGISTER_NODE(chatter::Greeter)
 ```
 
 The most important thing here is the `RCLCPP_COMPONENTS_REGISTER_NODE` macro. Calling this macro allows you to register your node class as a component which can dynamically be loaded into a process at runtime. This idea falls under the ROS "Composition" paradigm. If you're curious, you can read more about it [here](https://docs.ros.org/en/humble/Concepts/Intermediate/About-Composition.html).
+
+In the definition of the constuctor, we call the super constructor of `rclcpp::Node`. We also call `RCLCPP_INFO()` to log the string "Greeter node has been started" to the console when the node is constructor. The first parameter _must_ be a `rclcpp::Logger` object. We can access the node's logger object using `this->get_logger()`.
+
+> [!NOTE]
+> **From the ROS documentation:** Log messages have a severity level associated with them: `DEBUG`, `INFO`, `WARN`, `ERROR` or `FATAL`, in ascending order. Each node has a logger associated with it that automatically includes the node's name and namespace.
+>
+> Calling `RCLCPP_INFO()` will log a message with the `INFO` severity level. Calling `RCLCPP_DEBUG()` will log a message with the `DEBUG` severity level, and so on. Read more about logging in ROS 2 [here](https://docs.ros.org/en/foxy/Concepts/About-Logging.html).
 
 At this point, your package should look like this:
 ```

@@ -240,6 +240,13 @@ rclcpp_components_register_node(
   PLUGIN "chatter::Greeter"
   EXECUTABLE ${PROJECT_NAME}_Greeter
 )
+
+ament_export_include_directories(include)
+
+ament_export_libraries(${PROJECT_NAME})
+ament_export_dependencies(${dependencies})
+
+ament_package()
 ```
 
 `CMakeLists.txt` are written using CMake. [CMake](https://cmake.org/) is a powerful set of tools for managing the software build process.

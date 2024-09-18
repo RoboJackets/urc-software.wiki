@@ -242,6 +242,8 @@ rclcpp_components_register_node(
 )
 ```
 
+`CMakeLists.txt` are written using CMake. [CMake](https://cmake.org/) is a powerful set of tools for managing the software build process.
+
 ## ROS CLI
 
 > The _best_ way to learn about the ROS CLI is by going through https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html. However, this section provides a "snapshot" of the most important commands.

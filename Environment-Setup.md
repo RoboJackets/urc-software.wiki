@@ -27,4 +27,7 @@ Great! You now have a Ubuntu boot stick that is ready to use.
 
 ### Connect to `eduroam` on Ubuntu
 
+Congratulations! You have now dual booted Ubuntu 22.04 and Windows. Let's get Ubuntu connected to `eduroam`. First, click the top-right corner of Ubuntu. You should see "Wifi" in the dropdown.
+
+
 # Setting up the Codebase

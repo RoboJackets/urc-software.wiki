@@ -24,3 +24,5 @@ For this step, you will need a USB stick with at least 8 GB storage. Note that t
 Great! You now have a Ubuntu boot stick that is ready to use.
 
 ### Install Ubuntu alongside Windows 10/11
+
+# Setting up the Codebase

@@ -1,4 +1,4 @@
-This page contains instructions for setting up your environment to run our software. First things first, you **must** install Ubuntu 22.04. There are a few options depending on your host system's operating system and personal preference. If you already have Ubuntu installed in some capacity, skip to [Setting up the Codebase]
+This page contains instructions for setting up your environment to run our software. First things first, you **must** install Ubuntu 22.04. There are a few options depending on your host system's operating system and personal preference. If you already have Ubuntu installed in some capacity, skip to (Setting up the Codebase)[#setting-up-the-codebase].
 
 # Installing Ubuntu 22.04
 

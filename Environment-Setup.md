@@ -25,4 +25,6 @@ Great! You now have a Ubuntu boot stick that is ready to use.
 
 ### Install Ubuntu alongside Windows 10/11
 
+### Connect to `eduroam` on Ubuntu
+
 # Setting up the Codebase

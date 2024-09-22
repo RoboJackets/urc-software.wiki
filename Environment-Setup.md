@@ -8,11 +8,10 @@ This is the best long-term solution for running software based on ROS. It requir
 
 ### Prepare your machine
 
-1. **Disable encryption features.** Some computers have security features that prevent your from installing Ubuntu. One such feature is **BitLocker**. Follow this article to disable it: https://www.asus.com/support/faq/1047461/. Please let us know if this link stops working.
-2. **Access your computer's BIOS.** First, your need to figure out your computer's BIOS key. The best way to do this is to search "_Computer Model_ BIOS key" in Google. Make sure to replace _Computer Model_ with you're computer's model. Once you know the BIOS key, simply **restart your computer and repeatedly press the BIOS key during startup.**
-3. **Disable Secure boot**
-
-### Create a partition
+1. **Ensure your computer has space.** On Windows, use Windows OS Search (Windows + S shortcut) to search up ("Create and format hard disk partitions"). Open this application. Make sure that there is at least 100GB of "Unallocated" storage (or more if you wish). If not, then right click on your Windows partition (typically named "OS(C:)") and click "Shrink Volume...". This will allow you to free up some space (preferably 102400 MB). Once this is done, you should have enough free space to dual boot.
+2. **Disable encryption features.** Some computers have security features that prevent your from installing Ubuntu. One such feature is **BitLocker**. Follow this article to disable it: https://www.asus.com/support/faq/1047461/. Please let us know if this link stops working.
+3. **Access your computer's BIOS.** First, your need to figure out your computer's BIOS key. The best way to do this is to search "_Computer Model_ BIOS key" in Google. Make sure to replace _Computer Model_ with you're computer's model. Once you know the BIOS key, simply **restart your computer and repeatedly press the BIOS key during startup.**
+4. **Disable Secure boot** Most computers have a setting in BIOS that will allow you to disable this feature, you just have to find it. For example, in ASUS computers, the setting is typically found in Advanced Settings -> Boot -> Secure Boot. You will probably have to look around a bit in BIOS to find the setting; just make sure to disable it and *save* your changes. 
 
 ### Create an Ubuntu boot drive
 

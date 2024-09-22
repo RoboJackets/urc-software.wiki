@@ -39,3 +39,6 @@ For example, if your PR adds an implementation of the theta* path planning algor
 ```
 
 This makes it easier to understand what code your PR modifies, and what functionality is added or modified. If your PR is still a work in progress, it should either be a draft PR or have `WIP` as the category.
+
+### C++ Styling  
+We strongly recommend taking a look at [Google's C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for industry standard practices for C++ formatting. 

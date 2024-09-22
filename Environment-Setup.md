@@ -59,13 +59,13 @@ sudo apt upgrade
 sudo apt install ros-humble-desktop-full
 ```
 
-## 3. Install Colcon
+## Install Colcon
    
 ```bash
 sudo apt install python3-colcon-common-extensions
 ```
 
-## 4. bashrc Setup
+## bashrc Setup
 
 ```bash
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
@@ -80,7 +80,7 @@ echo "source /usr/share/gazebo/setup.sh" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-## 5. Create URC environment 
+## Create URC environment 
 
 ```bash
 cd <path to where you want to keep the project>
@@ -136,3 +136,9 @@ You should now have a file structure that looks like
      └── src
          └── urc-software
 ```
+
+## Bonus Steps (not required). 
+* Install terminator (`sudo apt install terminator`).  
+  * Right click the terminator terminal -> Preferences -> Keybindings for some cool new keybindings! Make sure to take advantage of split_horizontal and split_vertical for having multiple terminals in one screen easily.  
+* Install NeoVim (https://github.com/neovim/neovim/blob/master/INSTALL.md) and afterwards, install AstroNVim (https://docs.astronvim.com/). Watch some tutorials on NeoVim to learn how to view and edit your code very quickly!
+* Edit your `~/.bashrc` file (`vim ~/.bashrc` or open it in another editor). This script is automatically run whenever you open a new terminal. You can add aliases for commands, source repositories automatically, or anything else you want!
